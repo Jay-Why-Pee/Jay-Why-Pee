@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T01:02:36.951Z",
+  "lastUpdated": "2026-12-24T01:10:12.198Z",
   "articles": [
     {
       "title": "EU, Britain pause EV trade rules for two years to avoid 10% tariffs - Reuters",
@@ -66,27 +66,11 @@
       "category": "tech"
     },
     {
-      "title": "Daimler Truck and DEF open E-Motor technology for licensing - electrive.com",
-      "summary": "Daimler Truck and DEF open E-Motor technology for licensing  electrive.com",
-      "source": "news.google.com",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaEdjN0hJWW5kLW1lTjFIVGlpQl80UjFpQ3NBZXdKMVRUd2RVNExQeFhPLVRuN01QWDlabGVWVUtBejdGd0FlYWlhamQwTl9UekRpb3Jqcld2MnNab19LdlhJcHByZmNYV0Y3MGdaMXRYRzR2dDJRZUFFX1VnYnVDbm83cktERTZrRG1qVzhGRjRJaExjOGpvMmpIWTFGQQ?oc=5",
-      "category": "tech"
-    },
-    {
       "title": "DENSO Invests in Next Core Technologies to Enhance Performance of Electric Vehicles | News | Newsroom - DENSO Global",
       "summary": "DENSO Invests in Next Core Technologies to Enhance Performance of Electric Vehicles | News | Newsroom  DENSO Global",
       "source": "news.google.com",
       "date": "2026-03-19",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGbG1lc0xhOUViR0ctSlVybTdsQ25ZTWpMTFZ1TTlQV1RtREdPSDhIX1gwb1FBaFhRMjZreGFPdHNFNTNpaG8xd1NPa3ZLaHg4QVBKcmV1ME0yY2o4QXU0YWhGcmdYU3ZRZkpWRE5WMmdHZw?oc=5",
-      "category": "tech"
-    },
-    {
-      "title": "18 Range-Extender (EREV) vehicles expected in the U.S. (2026-2029) - TopElectricSUV",
-      "summary": "18 Range-Extender (EREV) vehicles expected in the U.S. (2026-2029)  TopElectricSUV",
-      "source": "news.google.com",
-      "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yc2ZabjVlNndhOUpmR0NxSm5DWmxyRlpBS2lEVXFrZTdPSy0zZlJxOFpVMm5LVDhvbU9DQVhYcXpvR2FqOEVUZEpUYmpRWUJTMHVGQUFVRDVOTWd3R1JteThVa1hZX0JZUWNpQmpPVDV3V1VUZXE4WDhhTVU?oc=5",
       "category": "tech"
     },
     {
@@ -98,11 +82,35 @@
       "category": "korea"
     },
     {
+      "title": "18 Range-Extender (EREV) vehicles expected in the U.S. (2026-2029) - TopElectricSUV",
+      "summary": "18 Range-Extender (EREV) vehicles expected in the U.S. (2026-2029)  TopElectricSUV",
+      "source": "news.google.com",
+      "date": "2026-11-26",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yc2ZabjVlNndhOUpmR0NxSm5DWmxyRlpBS2lEVXFrZTdPSy0zZlJxOFpVMm5LVDhvbU9DQVhYcXpvR2FqOEVUZEpUYmpRWUJTMHVGQUFVRDVOTWd3R1JteThVa1hZX0JZUWNpQmpPVDV3V1VUZXE4WDhhTVU?oc=5",
+      "category": "tech"
+    },
+    {
       "title": "What Is An EREV? Why Automakers Are Putting Gas Engines Back In EVs - Motor1.com",
       "summary": "What Is An EREV? Why Automakers Are Putting Gas Engines Back In EVs  Motor1.com",
       "source": "news.google.com",
       "date": "2026-09-09",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44LXhmenAtdGZxOFBjVEdsWGpDQnJEY1hrdC1lMXlMZmltZk02UGxCSll3SEFkSWZtQTNha0tuYmk4Z3llbkU3blBUcDBXRUcyb2ZKaWNRNGZRbGs0bHlyMlZlR2Rldw?oc=5",
+      "category": "tech"
+    },
+    {
+      "title": "Toyota Motor (TSE:7203) Brings EV Casting Tech to China While Pushing EU Rule Changes - Yahoo Finance",
+      "summary": "Toyota Motor (TSE:7203) Brings EV Casting Tech to China While Pushing EU Rule Changes  Yahoo Finance",
+      "source": "news.google.com",
+      "date": "2026-10-19",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZVJfbm95OU0zal9aNFVzOXZvMGNHVnhOSzRPSHp1MFdOMG91T01hdDZ2ZGZnOHZfSmFUUEpjSlR1b1d2U1NKM2xxREtzcWRNMlYtSUJkVDh2STk2RGFfQjRoNTVGeDRIamRybm5fOWxfNHZMcXg5aHM5VGlvVTBmMmtmMV9lbS1HaFJNZTd0UGo4RWM?oc=5",
+      "category": "tech"
+    },
+    {
+      "title": "Why Magna and ZF see range extenders bridging the gap to EVs - Automotive News",
+      "summary": "Why Magna and ZF see range extenders bridging the gap to EVs  Automotive News",
+      "source": "news.google.com",
+      "date": "2026-08-05",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NM0tVemtDQkE0M2pBVlk5STNBZFBiNG5xUmlJMXFnNE9tdHMzT1VGTmhQQTVKY2pOQ09yaUkxQWVpQkxzalhCVUNXN0FBUFJWMnU2cFFONm1OYWFMQnVtcXVtUXJhU0pLSlpvYy1pdHJoX0hsbUUycDJUYmY?oc=5",
       "category": "tech"
     },
     {
@@ -138,14 +146,6 @@
       "category": "tech"
     },
     {
-      "title": "LYNK & CO Launches Flagship Hybrid Electric Vehicle, Marking the \"China Moment\" for Global Hybrid Technology - Time Magazine",
-      "summary": "LYNK & CO Launches Flagship Hybrid Electric Vehicle, Marking the \"China Moment\" for Global Hybrid Technology  Time Magazine",
-      "source": "news.google.com",
-      "date": "2026-06-19",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2FYbGZYSmpPaXRiZ1EtOXJRU3ZnSEVtQS1GMFhEMVBMMHd3SGVNT21DV1oyQnVWRTEyT2wwZ21Fb2FYVW5TMTFkd0xkMHBCZm14WkJERC02Q2hpdjZnT0xSTlNYR29adHQxSk0wS1ZneG8xQXA0S1AwNG8tQ2ExN1loMnJJVjdtak1DVFlMR0lFbkxNNnh2QnpvalpVeURHam1EOEthRDVWdG1zYmhWQ3VxZ1pzZk9D?oc=5",
-      "category": "tech"
-    },
-    {
       "title": "Kia marks 40 years since Besta EV, Korea’s first electric vehicle - Electric & Hybrid Vehicle Technology International",
       "summary": "Kia marks 40 years since Besta EV, Korea’s first electric vehicle  Electric & Hybrid Vehicle Technology International",
       "source": "news.google.com",
@@ -162,28 +162,20 @@
       "category": "korea"
     },
     {
+      "title": "LYNK & CO Launches Flagship Hybrid Electric Vehicle, Marking the \"China Moment\" for Global Hybrid Technology - Time Magazine",
+      "summary": "LYNK & CO Launches Flagship Hybrid Electric Vehicle, Marking the \"China Moment\" for Global Hybrid Technology  Time Magazine",
+      "source": "news.google.com",
+      "date": "2026-06-19",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2FYbGZYSmpPaXRiZ1EtOXJRU3ZnSEVtQS1GMFhEMVBMMHd3SGVNT21DV1oyQnVWRTEyT2wwZ21Fb2FYVW5TMTFkd0xkMHBCZm14WkJERC02Q2hpdjZnT0xSTlNYR29adHQxSk0wS1ZneG8xQXA0S1AwNG8tQ2ExN1loMnJJVjdtak1DVFlMR0lFbkxNNnh2QnpvalpVeURHam1EOEthRDVWdG1zYmhWQ3VxZ1pzZk9D?oc=5",
+      "category": "tech"
+    },
+    {
       "title": "Chinese Auto Companies Race Ahead on EV Technology, Achieving 5-Minute Ultrafast Charging - U.S. News & World Report",
       "summary": "Chinese Auto Companies Race Ahead on EV Technology, Achieving 5-Minute Ultrafast Charging  U.S. News & World Report",
       "source": "news.google.com",
       "date": "2026-09-24",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXRlUzBSbGFIRzlIeVROeElfOFU5S2tTQ05RaDdWZUtyaEYwbXJyRDduR0FxS0cwWU9EcUFrb3BOSGY4UkM2RzFtbERsTWlhRzQ3MGppMm9vRy1GcDdsQWV4WkNSYi1PbHhNbGRZLTNiZ1Y4TDJXQVRqdGxYNjJoMG8wYXJwNjEwcG1LUDJ0SW4wdjVvdjRTTkE2cDEyTFZ2aTVmM2NPM2hkMEUya1pVc3E0a2xlMnZmbTJGZGVpTGFzcDRKSlZrcGhFMUJub1hnOVdDZTRDQkVncGhldmc?oc=5",
       "category": "tech"
-    },
-    {
-      "title": "Bosch EV Motors Cut Losses & Rare-Earth Use - Design News",
-      "summary": "Bosch EV Motors Cut Losses & Rare-Earth Use  Design News",
-      "source": "news.google.com",
-      "date": "2026-04-23",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemJ0TWhkMHJJREZZZ2ZNd3ZoQkk4U1dDVlo0NkR1QnFkWjFvYUNscmlHTld6Uk5wREg3SHUwRGhTLXJ2U3VidDdsZHZSOVV3aXNwTVFtUmZVTzJRNWFzMUtxREJabnphb2NSUzA4Q1RBdXA1dXpKeTVkOHZuQ2V2NQ?oc=5",
-      "category": "tech"
-    },
-    {
-      "title": "The Evolution of Automotive Steel Sheets in the Electric Vehicle Era - Hyundai Motor Group",
-      "summary": "The Evolution of Automotive Steel Sheets in the Electric Vehicle Era  Hyundai Motor Group",
-      "source": "news.google.com",
-      "date": "2026-09-22",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZGtCNUozQ3FFNXg2aUotQmo4WFFBaEhnbEFpRHRJNGRmdmdTamgyeXFidlo1QldPVzJ0MzgzNUhtOUFHLTI5RjY0X29nMlM3czlaekx2NzVpaUo1cUI4R1pUR3NCYkt6bVMxSEYxVDZoZXJOX3U1NTZ6UFl2X19CYTZsTHpQV1RHY3d5Z3AxaVlRQnpoQUo1dg?oc=5",
-      "category": "korea"
     },
     {
       "title": "After gaining EV sway, Chinese carmakers eye full hybrid market - South China Morning Post",
@@ -194,12 +186,20 @@
       "category": "market"
     },
     {
-      "title": "Hyundai Mobis develops power electric systems for all electric vehicle models - Repairer Driven News",
-      "summary": "Hyundai Mobis develops power electric systems for all electric vehicle models  Repairer Driven News",
+      "title": "The Evolution of Automotive Steel Sheets in the Electric Vehicle Era - Hyundai Motor Group",
+      "summary": "The Evolution of Automotive Steel Sheets in the Electric Vehicle Era  Hyundai Motor Group",
       "source": "news.google.com",
-      "date": "2026-05-12",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkpqQVpfRm80RGtfVHh6OFVXTEg5bE1zVktnTHlxY2ZDRnhKMUZxblpOWU9GaG9wT0JTNUpBdGp0bmNHN2s2b21sNzNGakZuYkJUU0lJUXhVWExLdTBtUUNTaTVaeVZDUHRpSGNSLTMwXy1vbWlGVUNOQmhOdHdCaW1pY2lhVFlqaDBvdTZuOTlFSm9sa2lBeUZ0aU04ajZOc2ZYMUVKb2RVWnFtNHpIR0ppQ0t2MnFydERvTDBIZ2FVdw?oc=5",
+      "date": "2026-09-22",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZGtCNUozQ3FFNXg2aUotQmo4WFFBaEhnbEFpRHRJNGRmdmdTamgyeXFidlo1QldPVzJ0MzgzNUhtOUFHLTI5RjY0X29nMlM3czlaekx2NzVpaUo1cUI4R1pUR3NCYkt6bVMxSEYxVDZoZXJOX3U1NTZ6UFl2X19CYTZsTHpQV1RHY3d5Z3AxaVlRQnpoQUo1dg?oc=5",
       "category": "korea"
+    },
+    {
+      "title": "Bosch EV Motors Cut Losses & Rare-Earth Use - Design News",
+      "summary": "Bosch EV Motors Cut Losses & Rare-Earth Use  Design News",
+      "source": "news.google.com",
+      "date": "2026-04-23",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemJ0TWhkMHJJREZZZ2ZNd3ZoQkk4U1dDVlo0NkR1QnFkWjFvYUNscmlHTld6Uk5wREg3SHUwRGhTLXJ2U3VidDdsZHZSOVV3aXNwTVFtUmZVTzJRNWFzMUtxREJabnphb2NSUzA4Q1RBdXA1dXpKeTVkOHZuQ2V2NQ?oc=5",
+      "category": "tech"
     },
     {
       "title": "Li Auto Reports 29,025 October Deliveries as Cumulative Sales Reach 1.86 Million Vehicles - Yahoo Finance",
@@ -208,6 +208,14 @@
       "date": "2026-11-02",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnN2dnBQVllrTzhoNkh0WWpHU1pxYm04b2stWER4bWNTY19oOUpUbnN4SENmWnV0NVlaNDBhN2g3Z1FERURjNFYxbmltUWRJSmN1Qy1ZYXp2RXZzangzOC13SXhkcGtWX0V0N3FVZml5N0VxSTVxYkMyYk9qUUdVZzhDSFN2aTY1Q2R4T0FJR2U?oc=5",
       "category": "tech"
+    },
+    {
+      "title": "Hyundai Mobis develops power electric systems for all electric vehicle models - Repairer Driven News",
+      "summary": "Hyundai Mobis develops power electric systems for all electric vehicle models  Repairer Driven News",
+      "source": "news.google.com",
+      "date": "2026-05-12",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkpqQVpfRm80RGtfVHh6OFVXTEg5bE1zVktnTHlxY2ZDRnhKMUZxblpOWU9GaG9wT0JTNUpBdGp0bmNHN2s2b21sNzNGakZuYkJUU0lJUXhVWExLdTBtUUNTaTVaeVZDUHRpSGNSLTMwXy1vbWlGVUNOQmhOdHdCaW1pY2lhVFlqaDBvdTZuOTlFSm9sa2lBeUZ0aU04ajZOc2ZYMUVKb2RVWnFtNHpIR0ppQ0t2MnFydERvTDBIZ2FVdw?oc=5",
+      "category": "korea"
     },
     {
       "title": "Wide Bandgap Technology Enhances Performance of Electric-Drive Vehicles - nlr.gov",
@@ -234,14 +242,6 @@
       "category": "tech"
     },
     {
-      "title": "Best electric cars 2026: The top 13 EVs on the market - The Independent",
-      "summary": "Best electric cars 2026: The top 13 EVs on the market  The Independent",
-      "source": "news.google.com",
-      "date": "2026-07-30",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUF2Nm04SGVPcVlvQk1oM1ZJWjl3TGxCQXNQUWJlSzlUZlRDajI3UkxWQUlDdGxUU291S2N0bkkyd1hvOXdxRTlnWDdmQlZvSHllSzgzZ0xDNHZsTGljcUV6YTJvR0E5aEZRRWtmR01MOTUyb1dRaHF2OGxjeGd5YkRUQWVUSXhYR3E0TldlbGI3QlF4LXdMd2pYV3ZNdw?oc=5",
-      "category": "market"
-    },
-    {
       "title": "Has vacuum specialist Dreame abandoned its electric car plans? - electrive.com",
       "summary": "Has vacuum specialist Dreame abandoned its electric car plans?  electrive.com",
       "source": "news.google.com",
@@ -250,11 +250,27 @@
       "category": "tech"
     },
     {
-      "title": "Tesla’s new rare-earth-free EV motor is a big deal, but not THAT big a deal - Electrek",
-      "summary": "Tesla’s new rare-earth-free EV motor is a big deal, but not THAT big a deal  Electrek",
+      "title": "Best electric cars 2026: The top 13 EVs on the market - The Independent",
+      "summary": "Best electric cars 2026: The top 13 EVs on the market  The Independent",
       "source": "news.google.com",
-      "date": "2026-09-04",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRU8wM1N4MDBEMEJpbk45ckMyRnhwcWJJRG96aDZpcm1yYU1LOUR1WkhmNWd3UXdyLWhkbjUyenNLWk4wZFRnbmFPMVcwYWV6ekY1ZzIwRHo3d1VzdnRRbEcyYllWSlphVnRzQnZWS0xQQUhLc0FQZFVDSEc2OXB5T0h1cVVBRWU0aWhwZEtrdlRZanJTMzBucjRtZFdtRGluMlpQbjlpXy0?oc=5",
+      "date": "2026-07-30",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUF2Nm04SGVPcVlvQk1oM1ZJWjl3TGxCQXNQUWJlSzlUZlRDajI3UkxWQUlDdGxUU291S2N0bkkyd1hvOXdxRTlnWDdmQlZvSHllSzgzZ0xDNHZsTGljcUV6YTJvR0E5aEZRRWtmR01MOTUyb1dRaHF2OGxjeGd5YkRUQWVUSXhYR3E0TldlbGI3QlF4LXdMd2pYV3ZNdw?oc=5",
+      "category": "market"
+    },
+    {
+      "title": "Ford Establishes New Product Creation and Industrialization Organization to Scale Next-Gen Vehicles and Technology - Ford From the Road",
+      "summary": "Ford Establishes New Product Creation and Industrialization Organization to Scale Next-Gen Vehicles and Technology  Ford From the Road",
+      "source": "news.google.com",
+      "date": "2026-04-15",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNThMekRBOVpLR1pPUktTb2J6X3lweEc3RUFabl95bTEyN2stRjBvUkhVSlUway14MEREMjNZOW00YWhjbFBjTU1nZ2N3M2RFcTVDa29Kak4xejQ5OF8yS0RlS3FKOTZUcGUxSVdGMG94ZWZ0NlRFTlRGM3dlenBzWGluRnNyNlNtS0EyVUJVcktTeFFyLWtnMDcxbUVfbk5GcDZhaXlyV3prTkxGZk94TXc4d2JySEky?oc=5",
+      "category": "tech"
+    },
+    {
+      "title": "Melbourne startup banks $2 million to scale electric motor core technology production - pv magazine Australia",
+      "summary": "Melbourne startup banks $2 million to scale electric motor core technology production  pv magazine Australia",
+      "source": "news.google.com",
+      "date": "2026-07-23",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQWNQTG9YRTVXc3N1VkFMUGtYQXFQSmpock8xZlFfZlF3Vk40ZzlmTUpzaEdabkRUZnVlUG9ucUFwbkVwM1llZlBRZk5GSDAwNzR0d3BnSG5YQWFsWWdNb3R2WUdyem40WW93VUNGWVZoUVd1ZGd3YXl4VlhoOHpROTUwZnBYME5UX241M1U5VnUzUURHcWY1a0doTDQzRmNXcDhnQmtodVJVWkM1LWxtWXFGV19pYTJnNXVzc0dqYTkwMHZiNDAwZU9zVXpHZHM?oc=5",
       "category": "tech"
     },
     {
@@ -266,19 +282,11 @@
       "category": "market"
     },
     {
-      "title": "Melbourne startup banks $2 million to scale electric motor core technology production - pv magazine Australia",
-      "summary": "Melbourne startup banks $2 million to scale electric motor core technology production  pv magazine Australia",
+      "title": "Tesla’s new rare-earth-free EV motor is a big deal, but not THAT big a deal - Electrek",
+      "summary": "Tesla’s new rare-earth-free EV motor is a big deal, but not THAT big a deal  Electrek",
       "source": "news.google.com",
-      "date": "2026-07-23",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQWNQTG9YRTVXc3N1VkFMUGtYQXFQSmpock8xZlFfZlF3Vk40ZzlmTUpzaEdabkRUZnVlUG9ucUFwbkVwM1llZlBRZk5GSDAwNzR0d3BnSG5YQWFsWWdNb3R2WUdyem40WW93VUNGWVZoUVd1ZGd3YXl4VlhoOHpROTUwZnBYME5UX241M1U5VnUzUURHcWY1a0doTDQzRmNXcDhnQmtodVJVWkM1LWxtWXFGV19pYTJnNXVzc0dqYTkwMHZiNDAwZU9zVXpHZHM?oc=5",
-      "category": "tech"
-    },
-    {
-      "title": "Ford Establishes New Product Creation and Industrialization Organization to Scale Next-Gen Vehicles and Technology - Ford From the Road",
-      "summary": "Ford Establishes New Product Creation and Industrialization Organization to Scale Next-Gen Vehicles and Technology  Ford From the Road",
-      "source": "news.google.com",
-      "date": "2026-04-15",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNThMekRBOVpLR1pPUktTb2J6X3lweEc3RUFabl95bTEyN2stRjBvUkhVSlUway14MEREMjNZOW00YWhjbFBjTU1nZ2N3M2RFcTVDa29Kak4xejQ5OF8yS0RlS3FKOTZUcGUxSVdGMG94ZWZ0NlRFTlRGM3dlenBzWGluRnNyNlNtS0EyVUJVcktTeFFyLWtnMDcxbUVfbk5GcDZhaXlyV3prTkxGZk94TXc4d2JySEky?oc=5",
+      "date": "2026-09-04",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRU8wM1N4MDBEMEJpbk45ckMyRnhwcWJJRG96aDZpcm1yYU1LOUR1WkhmNWd3UXdyLWhkbjUyenNLWk4wZFRnbmFPMVcwYWV6ekY1ZzIwRHo3d1VzdnRRbEcyYllWSlphVnRzQnZWS0xQQUhLc0FQZFVDSEc2OXB5T0h1cVVBRWU0aWhwZEtrdlRZanJTMzBucjRtZFdtRGluMlpQbjlpXy0?oc=5",
       "category": "tech"
     },
     {
@@ -346,6 +354,14 @@
       "category": "tech"
     },
     {
+      "title": "Vimag Labs secures patent for rare earth-free electric motor platform - ET Auto",
+      "summary": "Vimag Labs secures patent for rare earth-free electric motor platform  ET Auto",
+      "source": "news.google.com",
+      "date": "2026-07-09",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNkRGbjVMNGV1SlRCZzY1YWRaVUNLbURfbFhpb0s0VkFBQ0h2TWtCdzE2RFhZV2U3Sko0U1ViTmZTajRYM0d6bVo3RmZRSmpGaTcxYkh4cVp2X3c1QU1yTXFaUmdyOWl3bm5USHpyM0tUVTQyNXM1YTV0SHkyM2U4YmMzZDlwOTNGTV9WWERhbXNsOVRZTV94c2NVWndvbUh5V3Z6Qm1yTll1Zmd0VUhCYmpEUUZHa1VPd3lGeFZndlA5d0RjUmF4OUtQWVh3SjlKYjlTd3JMX2lWVGJz0gHiAUFVX3lxTE9POW5KMElpRU9KWk9UT2VpNTRsVjU3RFBVUUN3MDRQVnJ3YnpmRmJINVg0Mk1TbUFWNUFKRmJMMDdwSGFJbFBLWGJhZC16QVIyMEJUUG41MVVJMWZYWU91STdIazd3M1NMSFZBVWxFUDR3NXFFZDZkaWhvcVpRN1hINFhEWlkzd0hPNGI1Qm9OcVI2UUdrUUMycktIcFdBdi1MWEpZSWZ0cXJlVVhjLUlwVko5aEY3aGRNZTVYcEZhai1QMjYxbElORTF6dWowR2x6QUtuUWQza1djZWtwOWlXekE?oc=5",
+      "category": "tech"
+    },
+    {
       "title": "China’s rare-earth dominance is hard for EV makers to escape - Rest of World",
       "summary": "China’s rare-earth dominance is hard for EV makers to escape  Rest of World",
       "source": "news.google.com",
@@ -370,14 +386,6 @@
       "category": "tech"
     },
     {
-      "title": "Vimag Labs secures patent for rare earth-free electric motor platform - ET Auto",
-      "summary": "Vimag Labs secures patent for rare earth-free electric motor platform  ET Auto",
-      "source": "news.google.com",
-      "date": "2026-07-08",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNkRGbjVMNGV1SlRCZzY1YWRaVUNLbURfbFhpb0s0VkFBQ0h2TWtCdzE2RFhZV2U3Sko0U1ViTmZTajRYM0d6bVo3RmZRSmpGaTcxYkh4cVp2X3c1QU1yTXFaUmdyOWl3bm5USHpyM0tUVTQyNXM1YTV0SHkyM2U4YmMzZDlwOTNGTV9WWERhbXNsOVRZTV94c2NVWndvbUh5V3Z6Qm1yTll1Zmd0VUhCYmpEUUZHa1VPd3lGeFZndlA5d0RjUmF4OUtQWVh3SjlKYjlTd3JMX2lWVGJz0gHiAUFVX3lxTE9POW5KMElpRU9KWk9UT2VpNTRsVjU3RFBVUUN3MDRQVnJ3YnpmRmJINVg0Mk1TbUFWNUFKRmJMMDdwSGFJbFBLWGJhZC16QVIyMEJUUG41MVVJMWZYWU91STdIazd3M1NMSFZBVWxFUDR3NXFFZDZkaWhvcVpRN1hINFhEWlkzd0hPNGI1Qm9OcVI2UUdrUUMycktIcFdBdi1MWEpZSWZ0cXJlVVhjLUlwVko5aEY3aGRNZTVYcEZhai1QMjYxbElORTF6dWowR2x6QUtuUWQza1djZWtwOWlXekE?oc=5",
-      "category": "tech"
-    },
-    {
       "title": "U.S. Automakers Risk Being Reduced to Niche Producers of Gas Vehicles - The New York Times",
       "summary": "U.S. Automakers Risk Being Reduced to Niche Producers of Gas Vehicles  The New York Times",
       "source": "news.google.com",
@@ -391,14 +399,6 @@
       "source": "news.google.com",
       "date": "2026-10-02",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd0I0Nk9MUzNyWDFXdDEtWm9sUEZzVmNnMVF4dDdfbHQ2UVV3TXg3LVo2dHV2eDlFV3BOQ1Y0bEdRY1owZ3RpWjFJSlItdlUxXzVzSkF6R1pIQ1RKNWdPb0d5YWZDZXBaTU5QMTlONV9qTGJSZnBPeHlaVndoR18ydHp2VWo2MzBYVjB2TDBmdE5ab1RDZ2c?oc=5",
-      "category": "tech"
-    },
-    {
-      "title": "World premiere: The most powerful Mercedes AMG ever is electric - Electrek",
-      "summary": "World premiere: The most powerful Mercedes AMG ever is electric  Electrek",
-      "source": "news.google.com",
-      "date": "2026-05-19",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSUhiVU9uMVhJZkI3bkx0dzBkQmwxdTNvRGJmTy1DTlhQVUFET1I0eW5pM2lNdnJTVk5FeXJ4QkpKVHBZTWlCa1ItYnFNZTFhSWc1aTNlQ3Z4OVJ2Q0h2ZzVwRmk4cW85a3FzY2tLMjZrY1Bndy1tMVRxMlRKS2FSeW9KeXhhRjBDS014NWZCcUVTSDkzY01KQXBiUHNjTXZIcGxVSjJR?oc=5",
       "category": "tech"
     }
   ],
@@ -421,8 +421,8 @@
       },
       {
         "keyword": "AI 기반 모터 제어 시스템",
-        "summary": "최근 22건의 관련 뉴스가 보고됨",
-        "relevance": 22
+        "summary": "최근 20건의 관련 뉴스가 보고됨",
+        "relevance": 20
       },
       {
         "keyword": "고체 배터리 기술",
